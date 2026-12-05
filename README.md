@@ -1,20 +1,20 @@
 <p align="center">
   <a href="https://portfolio-c1u.pages.dev/">
-    <img src="https://raw.githubusercontent.com/muryllodouglashsoares/muryllodouglashsoares/main/hero.svg?v=2" alt="Muryllo Douglas — Construindo software do zero para resolver problemas reais" width="100%">
+    <img src="https://raw.githubusercontent.com/muryllodouglashsoares/muryllodouglashsoares/main/hero.svg?v=3" alt="Muryllo Douglas — Desenvolvedor Full Stack em formação. Construindo software do zero para resolver problemas reais" width="100%">
   </a>
 </p>
 
 <p align="center">
-  <a href="https://portfolio-c1u.pages.dev/"><img alt="Portfólio" src="https://img.shields.io/badge/Portf%C3%B3lio-12081F?style=for-the-badge&logo=googlechrome&logoColor=8B5CF6"></a>
-  <a href="https://www.linkedin.com/in/muryllo-douglas-henrique-soares-7a8416416/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-12081F?style=for-the-badge&logo=linkedin&logoColor=8B5CF6"></a>
-  <a href="mailto:muryllodouglash.soares@gmail.com"><img alt="E-mail" src="https://img.shields.io/badge/Email-12081F?style=for-the-badge&logo=gmail&logoColor=8B5CF6"></a>
+  <a href="https://portfolio-c1u.pages.dev/"><img alt="Portfólio" src="https://img.shields.io/badge/Portf%C3%B3lio-111111?style=for-the-badge&logo=googlechrome&logoColor=FFFFFF"></a>
+  <a href="https://www.linkedin.com/in/muryllo-douglas-henrique-soares-7a8416416/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-111111?style=for-the-badge&logo=linkedin&logoColor=FFFFFF"></a>
+  <a href="mailto:muryllodouglash.soares@gmail.com"><img alt="E-mail" src="https://img.shields.io/badge/Email-111111?style=for-the-badge&logo=gmail&logoColor=FFFFFF"></a>
 </p>
 
 ## Sobre mim
 
-Estudante do Ensino Médio Integrado ao Técnico em Informática no **IFPB — Campus Itaporanga**, com foco em desenvolvimento web e engenharia de software. Também me interesso por arquitetura, segurança e aplicações desktop.
+Desenvolvedor em formação, com experiência prática em construir produtos de software de ponta a ponta: aplicações web Full Stack (React, TypeScript, Fastify, PostgreSQL, Firebase) e aplicações desktop com Rust e Tauri. Meu foco é engenharia de software: arquitetura, autorização e segurança, testes automatizados e deploy.
 
-Aprendo construindo: cada projeto parte de um problema concreto, tem código aberto e registra o que ainda falta.
+Cursando o Ensino Médio Integrado ao Técnico em Informática no **IFPB — Campus Itaporanga**. Cada projeto abaixo parte de um problema concreto, tem código aberto e registra o que ainda falta.
 
 **Busco meu primeiro estágio ou vaga de desenvolvedor trainee.**
 
@@ -96,10 +96,10 @@ Tecnologias que usei nos projetos acima, agrupadas por onde apareceram.
 
 | Área | Tecnologias | Onde usei |
 | --- | --- | --- |
-| Frontend | ![TypeScript](https://img.shields.io/badge/TypeScript-12081F?style=flat-square&logo=typescript&logoColor=8B5CF6) ![React](https://img.shields.io/badge/React-12081F?style=flat-square&logo=react&logoColor=8B5CF6) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-12081F?style=flat-square&logo=tailwindcss&logoColor=8B5CF6) ![Vite](https://img.shields.io/badge/Vite-12081F?style=flat-square&logo=vite&logoColor=8B5CF6) | Todos os projetos web |
-| Backend e dados | ![Node.js](https://img.shields.io/badge/Node.js-12081F?style=flat-square&logo=nodedotjs&logoColor=8B5CF6) ![Fastify](https://img.shields.io/badge/Fastify-12081F?style=flat-square&logo=fastify&logoColor=8B5CF6) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-12081F?style=flat-square&logo=postgresql&logoColor=8B5CF6) ![Prisma](https://img.shields.io/badge/Prisma-12081F?style=flat-square&logo=prisma&logoColor=8B5CF6) ![Firebase](https://img.shields.io/badge/Firebase-12081F?style=flat-square&logo=firebase&logoColor=8B5CF6) | LexContract (API), Tekidu e IFConnect (Firebase) |
-| Desktop | ![Rust](https://img.shields.io/badge/Rust-12081F?style=flat-square&logo=rust&logoColor=8B5CF6) ![Tauri](https://img.shields.io/badge/Tauri-12081F?style=flat-square&logo=tauri&logoColor=8B5CF6) ![SQLite](https://img.shields.io/badge/SQLite-12081F?style=flat-square&logo=sqlite&logoColor=8B5CF6) | Evidence Finder e GitFlow Desktop |
-| Qualidade e infra | ![Vitest](https://img.shields.io/badge/Vitest-12081F?style=flat-square&logo=vitest&logoColor=8B5CF6) ![Playwright](https://img.shields.io/badge/Playwright-12081F?style=flat-square&logo=playwright&logoColor=8B5CF6) ![Docker](https://img.shields.io/badge/Docker-12081F?style=flat-square&logo=docker&logoColor=8B5CF6) ![Git](https://img.shields.io/badge/Git-12081F?style=flat-square&logo=git&logoColor=8B5CF6) ![Cloudflare](https://img.shields.io/badge/Cloudflare-12081F?style=flat-square&logo=cloudflare&logoColor=8B5CF6) | Testes, CI e deploy (LexContract, Tekidu) |
+| Frontend | ![TypeScript](https://img.shields.io/badge/TypeScript-111111?style=flat-square&logo=typescript&logoColor=FFFFFF) ![React](https://img.shields.io/badge/React-111111?style=flat-square&logo=react&logoColor=FFFFFF) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-111111?style=flat-square&logo=tailwindcss&logoColor=FFFFFF) ![Vite](https://img.shields.io/badge/Vite-111111?style=flat-square&logo=vite&logoColor=FFFFFF) | Todos os projetos web |
+| Backend e dados | ![Node.js](https://img.shields.io/badge/Node.js-111111?style=flat-square&logo=nodedotjs&logoColor=FFFFFF) ![Fastify](https://img.shields.io/badge/Fastify-111111?style=flat-square&logo=fastify&logoColor=FFFFFF) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-111111?style=flat-square&logo=postgresql&logoColor=FFFFFF) ![Prisma](https://img.shields.io/badge/Prisma-111111?style=flat-square&logo=prisma&logoColor=FFFFFF) ![Firebase](https://img.shields.io/badge/Firebase-111111?style=flat-square&logo=firebase&logoColor=FFFFFF) | LexContract (API), Tekidu e IFConnect (Firebase) |
+| Desktop | ![Rust](https://img.shields.io/badge/Rust-111111?style=flat-square&logo=rust&logoColor=FFFFFF) ![Tauri](https://img.shields.io/badge/Tauri-111111?style=flat-square&logo=tauri&logoColor=FFFFFF) ![SQLite](https://img.shields.io/badge/SQLite-111111?style=flat-square&logo=sqlite&logoColor=FFFFFF) | Evidence Finder e GitFlow Desktop |
+| Qualidade e infra | ![Vitest](https://img.shields.io/badge/Vitest-111111?style=flat-square&logo=vitest&logoColor=FFFFFF) ![Playwright](https://img.shields.io/badge/Playwright-111111?style=flat-square&logo=playwright&logoColor=FFFFFF) ![Docker](https://img.shields.io/badge/Docker-111111?style=flat-square&logo=docker&logoColor=FFFFFF) ![Git](https://img.shields.io/badge/Git-111111?style=flat-square&logo=git&logoColor=FFFFFF) ![Cloudflare](https://img.shields.io/badge/Cloudflare-111111?style=flat-square&logo=cloudflare&logoColor=FFFFFF) | Testes, CI e deploy (LexContract, Tekidu) |
 
 ## Formação e conquistas
 
@@ -112,5 +112,5 @@ Tecnologias que usei nos projetos acima, agrupadas por onde apareceram.
 [Portfólio](https://portfolio-c1u.pages.dev/) · [LinkedIn](https://www.linkedin.com/in/muryllo-douglas-henrique-soares-7a8416416/) · [E-mail](mailto:muryllodouglash.soares@gmail.com)
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/muryllodouglashsoares/muryllodouglashsoares/main/footer_wave.svg" alt="" width="100%">
+  <img src="https://raw.githubusercontent.com/muryllodouglashsoares/muryllodouglashsoares/main/footer_wave.svg?v=2" alt="Onda de sinal ruidoso sendo transformada em sinal limpo" width="100%">
 </p>
