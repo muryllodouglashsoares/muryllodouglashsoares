@@ -86,6 +86,7 @@ Mostra o que cada operação vai fazer antes de executá-la.
 ## Mais projetos
 
 - **[IFConnect](https://github.com/muryllodouglashsoares/IFConnect)** — rede social acadêmica com chat em tempo real, feita só com Firebase, sem backend próprio · [Estudo de caso](https://portfolio-c1u.pages.dev/projects/ifconnect)
+- **[Remote-Phone](https://github.com/muryllodouglashsoares/Remote-Phone)** — controle e interação remota com o computador a partir de um dispositivo móvel
 - **Landing pages de portfólio** (negócios fictícios, React + Tailwind) — [Savora](https://github.com/muryllodouglashsoares/savora-landing-page) · [FORJA](https://github.com/muryllodouglashsoares/gym-landing-page) · [OdontoPrime](https://github.com/muryllodouglashsoares/clinica-landing-page)
 - **[Mini Olimpíada de Robótica](https://github.com/muryllodouglashsoares/mini-robotics-competition)** — robô seguidor de linha em LEGO Spike Prime, em blocos e em Python
 - **[Woman Importance](https://github.com/muryllodouglashsoares/gamer-make-project)** — jogo 2D em GameMaker sobre respeito e igualdade de gênero
