@@ -45,8 +45,7 @@ Notas, frequência, boletim e comunicados em um só lugar, com quatro perfis: ad
 - Exportação de boletim em PDF e de relatórios em Excel/PDF.
 - PWA instalável, painel de acessibilidade e páginas carregadas sob demanda por perfil.
 
-`React` `TypeScript` `Firebase` `Cloudflare` `Vitest`<br>
-**Estado:** em desenvolvimento. Faltam CI/CD, testes de componentes e auditoria de acessibilidade.<br>
+`React` `TypeScript` `Firebase` `Cloudflare` `Vitest`
 [Código](https://github.com/muryllodouglashsoares/Tekidu) · [Aplicação](https://tekidu.pages.dev/) · [Estudo de caso](https://portfolio-c1u.pages.dev/projects/tekidu)
 
 <p>
@@ -62,8 +61,7 @@ App desktop para reencontrar informações em prints, PDFs e textos e saber de o
 - OCR local com Tesseract e exportação em PDF com `manifest.json` e verificação de SHA-256 das fontes.
 - Sem cliente de rede nem telemetria, verificado por testes.
 
-`Tauri` `Rust` `React` `TypeScript` `SQLite`<br>
-**Estado:** v0.1.0 em desenvolvimento. Faltam validação em Windows, instalador e testes com o modelo semântico real.<br>
+`Tauri` `Rust` `React` `TypeScript` `SQLite`
 [Código](https://github.com/muryllodouglashsoares/evidence-finder) · [Estudo de caso](https://portfolio-c1u.pages.dev/projects/evidence-finder)
 
 <p>
@@ -79,8 +77,7 @@ Mostra o que cada operação vai fazer antes de executá-la.
 - Git executado sem shell, caminhos validados e nenhuma operação com `--force`.
 - Branches, fetch/pull/push, importação de ZIP revisável e merge com prévia de conflitos.
 
-`Tauri` `Rust` `React` `TypeScript`<br>
-**Estado:** em desenvolvimento (fases 1 a 5). Sem resolução visual de conflitos nem pull requests.<br>
+`Tauri` `Rust` `React` `TypeScript`
 [Código](https://github.com/muryllodouglashsoares/gitflow)
 
 ## Mais projetos
