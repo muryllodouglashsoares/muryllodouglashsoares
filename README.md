@@ -45,7 +45,7 @@ Notas, frequência, boletim e comunicados em um só lugar, com quatro perfis: ad
 - Exportação de boletim em PDF e de relatórios em Excel/PDF.
 - PWA instalável, painel de acessibilidade e páginas carregadas sob demanda por perfil.
 
-`React` `TypeScript` `Firebase` `Cloudflare` `Vitest`
+`React` `TypeScript` `Firebase` `Cloudflare` `Vitest`<br>
 [Código](https://github.com/muryllodouglashsoares/Tekidu) · [Aplicação](https://tekidu.pages.dev/) · [Estudo de caso](https://portfolio-c1u.pages.dev/projects/tekidu)
 
 <p>
@@ -61,7 +61,7 @@ App desktop para reencontrar informações em prints, PDFs e textos e saber de o
 - OCR local com Tesseract e exportação em PDF com `manifest.json` e verificação de SHA-256 das fontes.
 - Sem cliente de rede nem telemetria, verificado por testes.
 
-`Tauri` `Rust` `React` `TypeScript` `SQLite`
+`Tauri` `Rust` `React` `TypeScript` `SQLite`<br>
 [Código](https://github.com/muryllodouglashsoares/evidence-finder) · [Estudo de caso](https://portfolio-c1u.pages.dev/projects/evidence-finder)
 
 <p>
